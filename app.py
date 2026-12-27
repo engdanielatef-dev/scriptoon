@@ -129,7 +129,7 @@ class Win(Adw.ApplicationWindow):
     # ------------------------------------------------------------ layout
     def build(s):
         ar = s.v['lang'] == 'ar'; Gtk.Widget.set_default_direction(Gtk.TextDirection.RTL if ar else Gtk.TextDirection.LTR); s.set_title(s.t('app')); s.ready = False
-        s.toast = Adw.ToastOverlay(); tv = Adw.ToolbarView(); s.toast.set_child(tv); hb = Adw.HeaderBar(title_widget=box(False, 8, lab(s.t('app'), 'brand'), lab('\u200ev' + VERSION, 'ver', valign=Gtk.Align.CENTER))); tv.add_top_bar(hb)
+        s.toast = Adw.ToastOverlay(); tv = Adw.ToolbarView(); s.toast.set_child(tv); hb = Adw.HeaderBar(title_widget=box(False, 9, Gtk.Image(file=HERE + '/assets/logo.png', pixel_size=28), lab(s.t('app'), 'brand'), lab('\u200ev' + VERSION, 'ver', valign=Gtk.Align.CENTER))); tv.add_top_bar(hb)
         s.lg = Gtk.Box(css_classes=['lang'], valign=Gtk.Align.CENTER); first = None
         for n, l in (('ar', 'عربي'), ('en', 'English')): b = Gtk.ToggleButton(label=l, active=s.v['lang'] == n); first and b.set_group(first); first = first or b; b.connect('toggled', s.language, n); s.lg.append(b)
         hb.pack_start(s.lg)
