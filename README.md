@@ -3,9 +3,9 @@
 <p align="center">Write a script. Get an explainer video, with drawings, captions and a voice.</p>
 
 <p align="center">
-<a href="https://github.com/engdanielatef-dev/scriptoon/releases/latest/download/Scriptoon-Windows-Setup.exe"><img src="docs/windows.svg" alt="Download for Windows"></a>
+<a href="https://github.com/engdanielatef-dev/scriptoon/releases/latest/download/Scriptoon-Windows-Setup.exe"><img src="docs/get-windows.svg" alt="Download for Windows"></a>
 &nbsp;
-<a href="https://github.com/engdanielatef-dev/scriptoon/releases/latest/download/Scriptoon-Linux.deb"><img src="docs/linux.svg" alt="Download for Linux"></a>
+<a href="https://github.com/engdanielatef-dev/scriptoon/releases/latest/download/Scriptoon-Linux.deb"><img src="docs/get-linux.svg" alt="Download for Linux"></a>
 </p>
 <p align="center"><sub>Version 0.1 · Free and open source · About 450 MB, because the voice is included</sub></p>
 
@@ -15,7 +15,7 @@ Paste your text and Scriptoon splits it into scenes, picks the drawings and read
 
 ## How it works
 
-<p align="center"><img src="docs/app.png" width="800" alt="The main window, with the script on the left and the styles on the right"></p>
+<p align="center"><img src="docs/main-window.png" width="800" alt="The main window, with the script on the left and the styles on the right"></p>
 
 1. Paste a script, or drop a text file into the box.
 2. Click a style to watch a sample of it, then choose a size and a voice.
