@@ -22,50 +22,49 @@ SLIDES = {'flow': ('مراحل ورا بعض', 'Flow'), 'cycle': ('دورة', 'C
 HELP0 = dict(ar='الكلام العادي كفاية، والأداة بتقسمه مشاهد لوحدها. ولو عايز تتحكم أكتر:', en='Plain text is enough, and the tool splits it into scenes. For more control:')
 CSS = '''
 window.scriptoon, window.scriptoon dialog { font-family: "Baloo Bhaijaan 2", "Archivo", sans-serif; }
-window.scriptoon { color: #F4F6FF; font-size: 15px; background-color: #0D1024; background-image:
-  radial-gradient(ellipse 60% 70% at 8% 0%, rgba(92,108,255,.62), rgba(92,108,255,0)),
-  radial-gradient(ellipse 55% 65% at 100% 8%, rgba(214,74,190,.42), rgba(214,74,190,0)),
-  radial-gradient(ellipse 60% 60% at 78% 104%, rgba(20,190,180,.42), rgba(20,190,180,0)),
-  radial-gradient(ellipse 50% 50% at 10% 108%, rgba(255,150,80,.26), rgba(255,150,80,0)); }
+window.scriptoon { color: #F3F5EF; font-size: 15px; background-color: #12211C; background-image:
+  radial-gradient(ellipse 70% 80% at 0% 0%, rgba(74,132,106,.55), rgba(74,132,106,0)),
+  radial-gradient(ellipse 50% 60% at 100% 100%, rgba(214,160,74,.20), rgba(214,160,74,0)),
+  radial-gradient(ellipse 60% 60% at 70% 0%, rgba(122,150,128,.20), rgba(122,150,128,0)); }
 .scriptoon headerbar { background: transparent; box-shadow: none; }
 .scriptoon .brand { font-weight: 800; font-size: 21px; font-family: "Archivo"; }
-.scriptoon .ver { font-size: 11px; font-weight: 700; font-family: "Archivo"; padding: 1px 8px; border-radius: 99px; background: rgba(255,255,255,.14); color: #DCE2FF; }
+.scriptoon .ver { font-size: 11px; font-weight: 700; font-family: "Archivo"; padding: 1px 8px; border-radius: 99px; background: rgba(255,255,255,.14); color: #DDE6DC; }
 .scriptoon scrolledwindow, .scriptoon viewport, .scriptoon toolbarview, .scriptoon stack { background: transparent; }
-.scriptoon .panel, .scriptoon scrolledwindow.panel, .scriptoon stack.foot { background-color: rgba(14,18,42,.46); background-image: linear-gradient(160deg, rgba(255,255,255,.13), rgba(255,255,255,.035) 45%, rgba(255,255,255,.06)); border: 1px solid rgba(255,255,255,.17); border-radius: 24px; box-shadow: 0 10px 30px rgba(4,6,24,.30), inset 0 1px 0 rgba(255,255,255,.20); }
+.scriptoon .panel, .scriptoon scrolledwindow.panel, .scriptoon stack.foot { background-color: rgba(12,24,20,.42); background-image: linear-gradient(160deg, rgba(255,255,255,.13), rgba(255,255,255,.035) 45%, rgba(255,255,255,.06)); border: 1px solid rgba(255,255,255,.17); border-radius: 24px; box-shadow: 0 10px 30px rgba(3,10,8,.30), inset 0 1px 0 rgba(255,255,255,.20); }
 .scriptoon stack.foot { padding: 14px 18px; }
 .scriptoon .h { font-weight: 700; font-size: 17px; }
-.scriptoon .dim { color: #B9C1DC; font-size: 14px; }
-.scriptoon textview, .scriptoon textview text { background: transparent; color: #F6F7FF; font-family: "Archivo", "Noto Sans Arabic", sans-serif; font-size: 17px; caret-color: #FFD166; }
-.scriptoon .hint { color: #AEB7D6; font-size: 19px; font-family: "Archivo"; }
-.scriptoon button.opt { background-image: none; background-color: rgba(255,255,255,.07); border: 2px solid rgba(255,255,255,.09); border-radius: 16px; padding: 6px; box-shadow: none; color: #F4F6FF; font-weight: 500; transition: background-color 150ms, border-color 150ms; }
+.scriptoon .dim { color: #B7C5BB; font-size: 14px; }
+.scriptoon textview, .scriptoon textview text { background: transparent; color: #F7F8F3; font-family: "Archivo", "Noto Sans Arabic", sans-serif; font-size: 17px; caret-color: #FFD166; }
+.scriptoon .hint { color: #A9BAAF; font-size: 19px; font-family: "Archivo"; }
+.scriptoon button.opt { background-image: none; background-color: rgba(255,255,255,.07); border: 2px solid rgba(255,255,255,.09); border-radius: 16px; padding: 6px; box-shadow: none; color: #F3F5EF; font-weight: 500; transition: background-color 150ms, border-color 150ms; }
 .scriptoon button.opt:hover { background-color: rgba(255,255,255,.15); }
 .scriptoon button.opt:checked, .scriptoon button.opt:checked:hover { color: #FFFFFF; border-color: #FFD166; background-color: rgba(255,209,102,.17); }
-.scriptoon button.opt:focus-visible, .scriptoon button.act:focus-visible { outline: 2px solid #A9CEFF; outline-offset: 2px; }
+.scriptoon button.opt:focus-visible, .scriptoon button.act:focus-visible { outline: 2px solid #FFE3A0; outline-offset: 2px; }
 .scriptoon button.opt label { line-height: 1.0; }
 .scriptoon button.opt.slim { padding: 2px 6px; min-height: 0; }
 .scriptoon .thumb { border-radius: 10px; }
 .scriptoon .tick { background: #FFD166; color: #14171C; border-radius: 99px; padding: 3px; margin: 7px; opacity: 0; }
 .scriptoon button.opt:checked .tick { opacity: 1; }
-.scriptoon .shape { border: 2.5px solid #C3CBE6; border-radius: 5px; }
+.scriptoon .shape { border: 2.5px solid #C2CFC5; border-radius: 5px; }
 .scriptoon button.opt:checked .shape { border-color: #FFD166; background: rgba(255,209,102,.22); }
 .scriptoon .ava { background: rgba(255,255,255,.16); border-radius: 99px; min-width: 36px; min-height: 36px; }
 .scriptoon button.opt:checked .ava { background: #FFD166; color: #14171C; }
 .scriptoon .num { font-size: 17px; font-weight: 700; font-family: "Archivo"; }
-.scriptoon button.act { border-radius: 15px; padding: 8px 18px; min-height: 32px; font-weight: 700; background-image: none; background-color: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.16); color: #F4F6FF; box-shadow: inset 0 1px 0 rgba(255,255,255,.14); }
+.scriptoon button.act { border-radius: 15px; padding: 8px 18px; min-height: 32px; font-weight: 700; background-image: none; background-color: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.16); color: #F3F5EF; box-shadow: inset 0 1px 0 rgba(255,255,255,.14); }
 .scriptoon button.act:hover { background-color: rgba(255,255,255,.21); }
 .scriptoon button.act.gold { color: #FFD98A; }
 .scriptoon button.act.main { background-image: linear-gradient(180deg, #FFDF94, #FFC94D); border-color: rgba(255,255,255,.5); color: #17140A; font-size: 17px; padding: 8px 28px; box-shadow: 0 6px 18px rgba(255,190,70,.28), inset 0 1px 0 rgba(255,255,255,.65); }
 .scriptoon button.act.main:hover { background-image: linear-gradient(180deg, #FFE7AC, #FFD36B); }
 .scriptoon button:disabled { opacity: .5; }
 .scriptoon .big { font-size: 27px; font-weight: 700; font-family: "Archivo"; }
-.scriptoon entry { background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.14); border-radius: 14px; min-height: 42px; padding: 0 14px; color: #F4F6FF; box-shadow: none; }
+.scriptoon entry { background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.14); border-radius: 14px; min-height: 42px; padding: 0 14px; color: #F3F5EF; box-shadow: none; }
 .scriptoon progressbar trough { min-height: 10px; border-radius: 9px; background: rgba(255,255,255,.14); }
-.scriptoon progressbar progress { min-height: 10px; border-radius: 9px; background-image: linear-gradient(90deg, #FFC94D, #FF8FC7); }
+.scriptoon progressbar progress { min-height: 10px; border-radius: 9px; background-image: linear-gradient(90deg, #F2B63C, #FFDF94); }
 .scriptoon .lang { background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.14); border-radius: 13px; padding: 2px; }
-.scriptoon .lang button { font-weight: 700; padding: 1px 12px; min-height: 26px; border-radius: 10px; background: transparent; box-shadow: none; color: #DCE2FF; }
+.scriptoon .lang button { font-weight: 700; padding: 1px 12px; min-height: 26px; border-radius: 10px; background: transparent; box-shadow: none; color: #DDE6DC; }
 .scriptoon .lang button:checked { background: rgba(255,255,255,.24); color: #FFFFFF; }
 .scriptoon .code { font-family: "DejaVu Sans Mono"; font-size: 13px; background: rgba(255,255,255,.08); border-radius: 10px; padding: 8px 12px; }
-.scriptoon dialog sheet { background-color: #1A1E42; background-image: radial-gradient(ellipse 80% 70% at 0% 0%, rgba(92,108,255,.42), rgba(92,108,255,0)), radial-gradient(ellipse 70% 70% at 100% 100%, rgba(190,70,180,.30), rgba(190,70,180,0)); border: 1px solid rgba(255,255,255,.2); border-radius: 24px; color: #F4F6FF; }
+.scriptoon dialog sheet { background-color: #1B2E27; background-image: radial-gradient(ellipse 80% 70% at 0% 0%, rgba(84,140,114,.36), rgba(84,140,114,0)); border: 1px solid rgba(255,255,255,.18); border-radius: 24px; color: #F3F5EF; }
 '''
 def fmt(s): s = round(s); return f'{s // 3600}:{s // 60 % 60:02d}:{s % 60:02d}' if s >= 3600 else f'{s // 60}:{s % 60:02d}'
 def lab(t, *cls, x=0, **k): return Gtk.Label(label=t, css_classes=list(cls), xalign=x, **k)
@@ -253,15 +252,18 @@ class App(Adw.Application):
         w.present()
 def screenshot(a, f, make=''):
     """scriptoon --screenshot out.png [gallery|video]: used to test the installed program"""
+    P = []
     def shot():
-        w = a.get_active_window(); p = Gtk.WidgetPaintable.new(w); n = Gtk.Snapshot(); p.snapshot(n, w.get_width(), w.get_height()); w.get_renderer().render_texture(n.to_node(), None).save_to_png(f); a.quit()
+        w = a.get_active_window() or a.get_windows()[0]; P or P.append(Gtk.WidgetPaintable.new(w)); n = Gtk.Snapshot(); P[0].snapshot(n, w.get_width(), w.get_height()); t = n.to_node()
+        if not t: w.queue_draw(); GLib.timeout_add(300, shot); return         # still being drawn: try again
+        w.get_renderer().render_texture(t, None).save_to_png(f); a.quit()
     def go():
         w = a.get_active_window(); w.example()
         if make == 'gallery': w.gallery()
         if make == 'video':
             w.buf.set_text('How it works\n\nThe server sends the page.'); w.nm.set_text('selftest'); w.start(); GLib.timeout_add(500, lambda: not (w.p is None and (shot() or True))); return
         GLib.timeout_add(2500, shot)
-    a.connect('activate', lambda *_: GLib.timeout_add(1500, go)); GLib.timeout_add_seconds(400, a.quit)
+    a.connect('activate', lambda *_: GLib.timeout_add(1500, go)); GLib.timeout_add_seconds(280, a.quit)
 if __name__ == '__main__':
     a = App()
     if '--screenshot' in sys.argv: a.set_flags(Gio.ApplicationFlags.NON_UNIQUE); screenshot(a, *sys.argv[sys.argv.index('--screenshot') + 1:][:2])
