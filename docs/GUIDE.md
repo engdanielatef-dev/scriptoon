@@ -1,7 +1,5 @@
 # Scriptoon guide
 
-[بالعربي](GUIDE.ar.md)
-
 Plain text is enough: Scriptoon splits it into scenes and picks the drawings. Use the marks below when you want more control.
 
 ## Writing the script

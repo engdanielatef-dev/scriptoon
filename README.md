@@ -1,52 +1,47 @@
-<p align="center"><img src="packaging/icon.png" width="110" alt=""></p>
-<h1 align="center">Scriptoon <sub>v0.1</sub></h1>
-<p align="center">Paste a script, pick a style, get a narrated explainer video.<br>It runs on your own computer, with no account and no internet needed.</p>
+<p align="center"><img src="docs/logo.png" width="150" alt="Scriptoon logo"></p>
+<h1 align="center">Scriptoon</h1>
+<p align="center">Write a script. Get an explainer video, with drawings, captions and a voice.</p>
+
 <p align="center">
 <a href="https://github.com/engdanielatef-dev/scriptoon/releases/latest/download/Scriptoon-Windows-Setup.exe"><img src="docs/windows.svg" alt="Download for Windows"></a>
 &nbsp;
 <a href="https://github.com/engdanielatef-dev/scriptoon/releases/latest/download/Scriptoon-Linux.deb"><img src="docs/linux.svg" alt="Download for Linux"></a>
 </p>
+<p align="center"><sub>Version 0.1 · Free and open source · About 450 MB, because the voice is included</sub></p>
 
-<p align="center"><img src="docs/app.png" width="820" alt="The Scriptoon window: the script on the left, styles on the right"></p>
+<p align="center"><img src="docs/styles.gif" width="720" alt="The same script in ten different styles"></p>
 
-## What it does
+Paste your text and Scriptoon splits it into scenes, picks the drawings and reads it aloud. The clip above is one script in all ten styles. Everything happens on your computer, so there is no account to make and nothing gets uploaded.
 
-- **10 video styles:** dark board, white board, motion graphics, animation, neon, maths, space, glass, magazine and code.
-- **13 step-by-step slides:** flows, cycles, graphs, code line by line, worked problems, trees and more.
-- **6 English voices**, American and British, at the speed you like.
-- **Landscape and portrait**, for YouTube and for Reels or Shorts, with captions.
-- **Arabic and English interface.**
+## How it works
 
-<p align="center"><img src="docs/styles.jpg" width="820" alt="The ten video styles"></p>
+<p align="center"><img src="docs/app.png" width="800" alt="The main window, with the script on the left and the styles on the right"></p>
+
+1. Paste a script, or drop a text file into the box.
+2. Click a style to watch a sample of it, then choose a size and a voice.
+3. Press **Make video**. It lands in `Videos/Scriptoon`.
+
+Plain text works. When you want a graph, a flow chart, a table or code explained line by line, the [guide](docs/GUIDE.md) shows what to type.
 
 ## Install
 
-**Windows 10 or 11 (64-bit).** Download the `.exe` and open it. Windows may show "Windows protected your PC", because the file is not signed yet: choose **More info**, then **Run anyway**.
+**Windows 10 and 11.** Run the installer. Windows will probably warn you that it doesn't recognise the app, because I haven't signed it. Click **More info**, then **Run anyway**.
 
-**Ubuntu 24.04, Mint 22, Debian 13 or newer.** Download the `.deb`, then:
+**Ubuntu 24.04, Mint 22, Debian 13 and newer.** Download the `.deb` and run:
 
 ```bash
 sudo apt install ./Scriptoon-Linux.deb
 ```
 
-The download is large because the voice model is included.
+## Before you start
 
-## Make your first video
+- The voices speak English only. There are six, American and British.
+- Long scripts take a while. A graphics card from NVIDIA helps, but you don't need one.
+- This is version 0.1, so expect a few rough edges. If a video comes out wrong, [open an issue](https://github.com/engdanielatef-dev/scriptoon/issues) and paste the script that caused it.
 
-1. Paste your English script, or drop a text file on the box.
-2. Click a style to watch a sample of it, then pick a size and a voice.
-3. Press **Preview** to see the scenes, then **Make video**.
+## Run it from source
 
-Your videos are saved in `Videos/Scriptoon`. The **[full guide](docs/GUIDE.md)** shows how to add titles, lists, code, graphs and questions. **[الدليل بالعربي](docs/GUIDE.ar.md)**
-
-## Good to know
-
-- The voice speaks English only. A line in Arabic becomes a silent side note.
-- This is an early version. If something breaks, open an issue and include your script.
-
-## Run from source
-
-On Linux with GTK 4, libadwaita 1.5+, PyGObject, pycairo and ffmpeg installed:
+You need Linux with GTK 4, libadwaita 1.5 or newer, PyGObject, pycairo and ffmpeg.
 
 ```bash
 python3 -m venv env && env/bin/pip install -r requirements.txt
@@ -54,8 +49,6 @@ python3 packaging/fetch.py
 python3 app.py
 ```
 
-The installers are built by [this workflow](.github/workflows/build.yml).
-
 ## Licence
 
-[GPL-3.0](LICENSE): free to use, share and change. Parts made by others are listed in [NOTICE.md](NOTICE.md).
+[GPL-3.0](LICENSE). The voice model, fonts and libraries come from other projects, listed in [NOTICE.md](NOTICE.md).
