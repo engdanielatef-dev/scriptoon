@@ -1,10 +1,10 @@
 #!/bin/sh
 # Debian / Ubuntu / Mint package (needs dist/voice and models)
 set -e
-R=build/deb; L=$R/opt/scriptoon; rm -rf $R; mkdir -p $L $R/DEBIAN $R/usr/bin $R/usr/share/applications $R/usr/share/icons/hicolor/scalable/apps
+R=build/deb; L=$R/opt/scriptoon; rm -rf $R; mkdir -p $L $R/DEBIAN $R/usr/bin $R/usr/share/applications $R/usr/share/icons/hicolor/512x512/apps $R/usr/share/icons/hicolor/128x128/apps
 cp -r app.py director.py heat.py icons.py looks.py make.py paths.py render.py slides.py assets examples fonts models licenses LICENSE NOTICE.md dist/voice $L/
 I=io.github.engdanielatef_dev.Scriptoon
-cp packaging/icon.svg $R/usr/share/icons/hicolor/scalable/apps/$I.svg
+cp packaging/icon-512.png $R/usr/share/icons/hicolor/512x512/apps/$I.png; cp assets/logo.png $R/usr/share/icons/hicolor/128x128/apps/$I.png
 printf '#!/bin/sh\nexec /usr/bin/python3 /opt/scriptoon/app.py "$@"\n' > $R/usr/bin/scriptoon; chmod 755 $R/usr/bin/scriptoon
 cat > $R/usr/share/applications/$I.desktop <<E
 [Desktop Entry]
