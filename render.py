@@ -290,7 +290,7 @@ class Table:
 class Quiz:
     dur = 1.5
     def __init__(s, q, v): s.v = v; s.n = len(v['opts']); s.cues = ['q'] + ['o%d' % i for i in range(s.n)] + ['a0']; s.at = v['ans'] if not s.n else ''
-    def g(s, w, k): a = 58 * k * TH.zb; b = 50 * k * TH.zb; hq = wrap(s.v['text'], a, TH.BD, w)[2]; O = [wrap(o, b, TH.BD, w - 130 * k)[2] + 30 * k for o in s.v['opts']]; return a, b, hq, O
+    def g(s, w, k): a = 58 * k * TH.zb; b = 50 * k * TH.zb; hq = wrap(s.v['text'], a, TH.BD, w)[2]; O = [wrap(o, b, TH.BD, w - 190 * k)[2] + 30 * k for o in s.v['opts']]; return a, b, hq, O
     def h(s, w, k): a, b, hq, O = s.g(w, k); return (78 * k if s.v['src'] else 0) + hq + 28 * k + sum(O) + 16 * k * len(O) + (wrap(s.at, b, TH.BD, w - 60 * k)[2] + 60 * k if s.at else 0)
     def d(s, c, x, y, w, k, E, i, j):
         e = E('q')
@@ -303,7 +303,7 @@ class Quiz:
             if q > 0:
                 c.save(); K_ = TH.box(c, x, y, w, h, q, i, n); ok = n == s.v['right'] and done > 0; al = 1 if ok or done <= 0 or s.v['right'] is None else 1 - .6 * cl(done / .3)
                 if ok: rr(c, x, y, w * io(done / .4), h, 14); col(c, '#1E9E62'); c.fill(); K_ = '#FFFFFF' if done > .2 else K_
-                one(c, x + 55 * k, y + h / 2, 'ABCDEF'[n], b * 1.1, TH.HD, K_ if ok or STYLE == 'motion' else TH.ac(i, n), .5, al); text(c, x + 105 * k, y + 15 * k, o, b, TH.BD, K_, w - 130 * k, 0, q - .15, a=al)
+                one(c, x + 55 * k, y + h / 2, 'ABCDEF'[n], b * 1.1, TH.HD, K_ if ok or STYLE == 'motion' else TH.ac(i, n), .5, al); text(c, x + 105 * k, y + 15 * k, o, b, TH.BD, K_, w - 190 * k, 0, q - .15, a=al)
                 if ok and done > .3: col(c, '#FFFFFF'); icons.draw(c, 'check', x + w - 48 * k, y + h / 2, 58 * k, io((done - .3) / .5), 5)
                 c.restore()
             y += h + 16 * k
