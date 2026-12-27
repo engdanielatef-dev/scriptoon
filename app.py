@@ -36,12 +36,12 @@ window.scriptoon { color: #F3F5EF; font-size: 15px; background-color: #12211C; b
 .scriptoon .dim { color: #B7C5BB; font-size: 14px; }
 .scriptoon textview, .scriptoon textview text { background: transparent; color: #F7F8F3; font-family: "Archivo", "Noto Sans Arabic", sans-serif; font-size: 17px; caret-color: #FFD166; }
 .scriptoon .hint { color: #A9BAAF; font-size: 19px; font-family: "Archivo"; }
-.scriptoon button.opt { background-image: none; background-color: rgba(255,255,255,.07); border: 2px solid rgba(255,255,255,.09); border-radius: 16px; padding: 6px; box-shadow: none; color: #F3F5EF; font-weight: 500; transition: background-color 150ms, border-color 150ms; }
-.scriptoon button.opt:hover { background-color: rgba(255,255,255,.15); }
-.scriptoon button.opt:checked, .scriptoon button.opt:checked:hover { color: #FFFFFF; border-color: #FFD166; background-color: rgba(255,209,102,.17); }
+.scriptoon button.opt { background-image: none; background-color: transparent; border: 2px solid transparent; border-radius: 16px; padding: 6px; box-shadow: none; color: #D5DED6; font-weight: 500; transition: background-color 160ms ease-out, border-color 160ms ease-out; }
+.scriptoon button.opt:hover { background-color: rgba(255,255,255,.08); color: #F3F5EF; }
+.scriptoon button.opt:checked, .scriptoon button.opt:checked:hover { color: #FFFFFF; border-color: #FFD166; background-color: rgba(255,209,102,.10); }
 .scriptoon button.opt:focus-visible, .scriptoon button.act:focus-visible { outline: 2px solid #FFE3A0; outline-offset: 2px; }
 .scriptoon button.opt label { line-height: 1.0; }
-.scriptoon button.opt.slim { padding: 2px 6px; min-height: 0; }
+.scriptoon button.opt.slim { padding: 2px 6px; min-height: 0; border-radius: 99px; }
 .scriptoon .thumb { border-radius: 10px; }
 .scriptoon .tick { background: #FFD166; color: #14171C; border-radius: 99px; padding: 3px; margin: 7px; opacity: 0; }
 .scriptoon button.opt:checked .tick { opacity: 1; }
@@ -50,19 +50,21 @@ window.scriptoon { color: #F3F5EF; font-size: 15px; background-color: #12211C; b
 .scriptoon .ava { background: rgba(255,255,255,.16); border-radius: 99px; min-width: 36px; min-height: 36px; }
 .scriptoon button.opt:checked .ava { background: #FFD166; color: #14171C; }
 .scriptoon .num { font-size: 17px; font-weight: 700; font-family: "Archivo"; }
-.scriptoon button.act { border-radius: 15px; padding: 8px 18px; min-height: 32px; font-weight: 700; background-image: none; background-color: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.16); color: #F3F5EF; box-shadow: inset 0 1px 0 rgba(255,255,255,.14); }
-.scriptoon button.act:hover { background-color: rgba(255,255,255,.21); }
-.scriptoon button.act.gold { color: #FFD98A; }
-.scriptoon button.act.main { background-image: linear-gradient(180deg, #FFDF94, #FFC94D); border-color: rgba(255,255,255,.5); color: #17140A; font-size: 17px; padding: 8px 28px; box-shadow: 0 6px 18px rgba(255,190,70,.28), inset 0 1px 0 rgba(255,255,255,.65); }
-.scriptoon button.act.main:hover { background-image: linear-gradient(180deg, #FFE7AC, #FFD36B); }
+.scriptoon button.act { border-radius: 99px; padding: 5px 18px; min-height: 32px; font-weight: 600; background-image: none; background-color: rgba(255,255,255,.08); border: none; color: #F3F5EF; box-shadow: none; transition: background-color 160ms ease-out, box-shadow 160ms ease-out, transform 120ms ease-out; }
+.scriptoon button.act:hover { background-color: rgba(255,255,255,.16); }
+.scriptoon button.act.gold { color: #FFDB8C; background-color: rgba(255,209,102,.13); }
+.scriptoon button.act.main { background-image: none; background-color: #FFD166; color: #1B1A12; font-size: 16px; font-weight: 700; padding: 6px 28px; min-height: 36px; }
+.scriptoon button.act.main:hover { background-image: none; background-color: #FFDD8C; box-shadow: 0 4px 16px rgba(255,209,102,.24); }
+.scriptoon button.act.gold:hover { background-color: rgba(255,209,102,.23); }
+.scriptoon button.act:active { transform: scale(.97); }
 .scriptoon button:disabled { opacity: .5; }
 .scriptoon .big { font-size: 27px; font-weight: 700; font-family: "Archivo"; }
-.scriptoon entry { background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.14); border-radius: 14px; min-height: 42px; padding: 0 14px; color: #F3F5EF; box-shadow: none; }
+.scriptoon entry { background: rgba(255,255,255,.07); border: none; border-radius: 99px; min-height: 42px; padding: 0 18px; color: #F3F5EF; box-shadow: none; }
 .scriptoon progressbar trough { min-height: 10px; border-radius: 9px; background: rgba(255,255,255,.14); }
 .scriptoon progressbar progress { min-height: 10px; border-radius: 9px; background-image: linear-gradient(90deg, #F2B63C, #FFDF94); }
-.scriptoon .lang { background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.14); border-radius: 13px; padding: 2px; }
-.scriptoon .lang button { font-weight: 700; padding: 1px 12px; min-height: 26px; border-radius: 10px; background: transparent; box-shadow: none; color: #DDE6DC; }
-.scriptoon .lang button:checked { background: rgba(255,255,255,.24); color: #FFFFFF; }
+.scriptoon .lang { background: rgba(255,255,255,.08); border: none; border-radius: 99px; padding: 3px; }
+.scriptoon .lang button { font-weight: 600; padding: 0 13px; min-height: 26px; border-radius: 99px; background: transparent; box-shadow: none; color: #C9D4CB; transition: background-color 160ms ease-out; }
+.scriptoon .lang button:checked { background: rgba(255,255,255,.18); color: #FFFFFF; }
 .scriptoon .code { font-family: "DejaVu Sans Mono"; font-size: 13px; background: rgba(255,255,255,.08); border-radius: 10px; padding: 8px 12px; }
 .scriptoon dialog sheet { background-color: #1B2E27; background-image: radial-gradient(ellipse 80% 70% at 0% 0%, rgba(84,140,114,.36), rgba(84,140,114,0)); border: 1px solid rgba(255,255,255,.18); border-radius: 24px; color: #F3F5EF; }
 '''
@@ -71,7 +73,7 @@ def lab(t, *cls, x=0, **k): return Gtk.Label(label=t, css_classes=list(cls), xal
 def box(v=False, gap=8, *kids, **k):
     b = Gtk.Box(orientation=int(v), spacing=gap, **k); [b.append(x) for x in kids]; return b
 def button(t, cb, *cls, icon=None):
-    b = Gtk.Button(css_classes=['act', *cls]); b.set_child(box(False, 8, Gtk.Image(icon_name=icon), Gtk.Label(label=t), halign=Gtk.Align.CENTER) if icon else Gtk.Label(label=t)); b.connect('clicked', lambda *_: cb()); return b
+    b = Gtk.Button(css_classes=['act', *cls], valign=Gtk.Align.CENTER); b.set_child(box(False, 8, Gtk.Image(icon_name=icon), Gtk.Label(label=t), halign=Gtk.Align.CENTER) if icon else Gtk.Label(label=t)); b.connect('clicked', lambda *_: cb()); return b
 _tex = {}
 def texture(f):
     if f not in _tex: _tex[f] = Gdk.Texture.new_from_filename(f)
