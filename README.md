@@ -34,7 +34,7 @@ The download is large because the voice model is included.
 ## Make your first video
 
 1. Paste your English script, or drop a text file on the box.
-2. Pick a style, a size and a voice.
+2. Click a style to watch a sample of it, then pick a size and a voice.
 3. Press **Preview** to see the scenes, then **Make video**.
 
 Your videos are saved in `Videos/Scriptoon`. The **[full guide](docs/GUIDE.md)** shows how to add titles, lists, code, graphs and questions. **[الدليل بالعربي](docs/GUIDE.ar.md)**
