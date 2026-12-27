@@ -12,10 +12,10 @@ VOICES = ['af_heart', 'am_michael', 'bf_emma', 'bm_george', 'af_bella', 'am_fenr
 T = dict(
  ar=dict(app='Scriptoon', script='السكريبت', open='افتح ملف', example='جرّب مثال', hint='Just get your script and drop it here', words='{} كلمة', style='الستايل', dark='دارك بورد', white='وايت بورد', motion='موشن جرافيك', animation='أنيميشن', neon='نيون', math='معادلات', space='فضاء', glass='زجاج', magazine='مجلة', dev='كود', size='المقاس', wide='بالعرض', tall='بالطول', both='الاتنين', wide_s='يوتيوب', tall_s='ريلز وشورتس', both_s='فيديوهين',
   voice='الصوت', tap='دوس عشان تسمع', us='أمريكي', uk='بريطاني', speed='السرعة', name='اسم الفيديو', length='طول الفيديو', preview='معاينة', make='اعمل الفيديو', cancel='إلغاء', folder='فولدر الفيديوهات', help='إزاي أكتب السكريبت', play='شغّل الفيديو', show='افتح الفولدر', new='فيديو جديد', ready='الفيديو جاهز', prep='بجهّز السكريبت', draw='برسم المعاينة', v='بسجّل الصوت', d='برسم الفيديو', j='بجمّع الفيديو', left='فاضل حوالي {} دقيقة', left1='فاضل أقل من دقيقة', long='الريلز والشورتس آخرهم 3 دقايق، والسكريبت ده أطول.',
-  empty='الصق السكريبت الأول', arabic='السكريبت لازم يكون بالإنجليزي. الصوت اللي على الجهاز مابيتكلمش عربي.', nospace='المساحة مش كفاية، محتاج حوالي {} جيجا فاضية.', bad='حصلت مشكلة: {}', died='الأداة وقفت فجأة. جرب تاني وهتكمل من مكان ما وقفت.', stopped='اتلغى. لو شغلته تاني بنفس الاختيارات هيكمل من مكان ما وقف.', noread='مقدرتش أفتح الملف ده', closing='الفيديو لسه بيتعمل', closing_b='لو قفلت دلوقتي هيقف، وتقدر تكمله بعدين من مكان ما وقف.', stay='كمّل', quit='اقفل', pv='معاينة المشاهد', slide='أضف سلايد', slide_h='دوس على السلايد يتحط مكان المؤشر، وبعدها غيّر الكلام اللي جواه. السطر اللي بيبدأ بـ > هو اللي الصوت بيقوله.'),
+  empty='الصق السكريبت الأول', arabic='السكريبت لازم يكون بالإنجليزي. الصوت اللي على الجهاز مابيتكلمش عربي.', nospace='المساحة مش كفاية، محتاج حوالي {} جيجا فاضية.', bad='حصلت مشكلة: {}', died='الأداة وقفت فجأة. جرب تاني وهتكمل من مكان ما وقفت.', stopped='اتلغى. لو شغلته تاني بنفس الاختيارات هيكمل من مكان ما وقف.', noread='مقدرتش أفتح الملف ده', closing='الفيديو لسه بيتعمل', closing_b='لو قفلت دلوقتي هيقف، وتقدر تكمله بعدين من مكان ما وقف.', stay='كمّل', quit='اقفل', pv='معاينة المشاهد', look='معاينة الستايل', use='استخدم الستايل ده', prev='اللي قبله', next='اللي بعده', slide='أضف سلايد', slide_h='دوس على السلايد يتحط مكان المؤشر، وبعدها غيّر الكلام اللي جواه. السطر اللي بيبدأ بـ > هو اللي الصوت بيقوله.'),
  en=dict(app='Scriptoon', script='Script', open='Open file', example='Try an example', hint='Just get your script and drop it here', words='{} words', style='Style', dark='Dark board', white='White board', motion='Motion graphics', animation='Animation', neon='Neon', math='Maths', space='Space', glass='Glass', magazine='Magazine', dev='Code', size='Size', wide='Landscape', tall='Portrait', both='Both', wide_s='YouTube', tall_s='Reels and Shorts', both_s='Two videos',
   voice='Voice', tap='Click to listen', us='American', uk='British', speed='Speed', name='Video name', length='Video length', preview='Preview', make='Make video', cancel='Cancel', folder='Videos folder', help='How to write the script', play='Play video', show='Open folder', new='New video', ready='Your video is ready', prep='Reading the script', draw='Drawing the preview', v='Recording the voice', d='Drawing the video', j='Joining the video', left='About {} min left', left1='Less than a minute left', long='Reels and Shorts stop at 3 minutes, and this script is longer.',
-  empty='Paste a script first', arabic='The script must be in English. The voice on this computer cannot speak Arabic.', nospace='Not enough space. About {} GB must be free.', bad='Something went wrong: {}', died='The tool stopped suddenly. Try again and it will continue from where it stopped.', stopped='Cancelled. Start it again with the same choices and it will continue from where it stopped.', noread='This file could not be opened', closing='The video is not finished', closing_b='If you close now it stops. You can continue later from the same point.', stay='Keep going', quit='Close', pv='Scene preview', slide='Add a slide', slide_h='Click a slide to put it at the cursor, then change its words. A line that starts with > is what the voice says.'))
+  empty='Paste a script first', arabic='The script must be in English. The voice on this computer cannot speak Arabic.', nospace='Not enough space. About {} GB must be free.', bad='Something went wrong: {}', died='The tool stopped suddenly. Try again and it will continue from where it stopped.', stopped='Cancelled. Start it again with the same choices and it will continue from where it stopped.', noread='This file could not be opened', closing='The video is not finished', closing_b='If you close now it stops. You can continue later from the same point.', stay='Keep going', quit='Close', pv='Scene preview', look='Style preview', use='Use this style', prev='Previous', next='Next', slide='Add a slide', slide_h='Click a slide to put it at the cursor, then change its words. A line that starts with > is what the voice says.'))
 HELP = dict(ar=[('# عنوان', 'جزء جديد بعنوان'), ('- نقطة', 'قايمة نقط'), ('1. خطوة', 'قايمة مرقمة'), ('سطر بالعربي', 'ملحوظة على الجنب، مابتتقالش'), ('``` كود ```', 'كود بيتكتب على الشاشة، مابيتقالش'), ('| a | b |', 'جدول، مابيتقالش'), ('A -> B -> C', 'مراحل بأسهم. وباقي الرسومات من زرار «أضف سلايد»'), ('> The voice says this line', 'جوه أي سلايد أو كود: الكلام اللي بيتقال على السطور اللي فوقه'), ('Q (Final Spring 2024): What is a server?\nA) A program that waits\nB) A cable\nAnswer: A', 'سؤال امتحان: وقفة، وبعدها الإجابة')],
  en=[('# Title', 'A new part with a title'), ('- Point', 'Bullet list'), ('1. Step', 'Numbered list'), ('A line in Arabic', 'A side note, not spoken'), ('``` code ```', 'Code written on screen, not spoken'), ('| a | b |', 'A table, not spoken'), ('A -> B -> C', 'Steps with arrows. The other drawings are under Add a slide'), ('> The voice says this line', 'Inside a slide or code: what is said about the lines above it'), ('Q (Final Spring 2024): What is a server?\nA) A program that waits\nB) A cable\nAnswer: A', 'Exam question: a pause, then the answer')])
 SLIDES = {'flow': ('مراحل ورا بعض', 'Flow'), 'cycle': ('دورة', 'Cycle'), 'sequence': ('رسايل بين طرفين', 'Messages'), 'compare': ('مقارنة', 'Comparison'), 'code': ('شرح كود', 'Code, line by line'), 'terminal': ('أوامر لينكس', 'Terminal'), 'steps': ('حل مسألة', 'Worked problem'), 'graph': ('رسم بياني', 'Graph'), 'venn': ('مجموعات', 'Sets'), 'gantt': ('جدولة CPU', 'CPU schedule'), 'tree': ('شجرة', 'Tree'), 'timeline': ('خط زمني', 'Timeline'), 'mistake': ('غلط وصح', 'Wrong and right')}      # examples/slides, assets/slides
@@ -42,6 +42,9 @@ window.scriptoon { color: #F3F5EF; font-size: 15px; background-color: #12211C; b
 .scriptoon button.opt:focus-visible, .scriptoon button.act:focus-visible { outline: 2px solid #FFE3A0; outline-offset: 2px; }
 .scriptoon button.opt label { line-height: 1.0; }
 .scriptoon button.opt.slim { padding: 2px 6px; min-height: 0; border-radius: 99px; }
+.scriptoon .screen { border-radius: 14px; }
+.scriptoon button.round { border-radius: 99px; min-width: 38px; min-height: 38px; padding: 0; background: rgba(255,255,255,.08); box-shadow: none; border: none; color: #F3F5EF; }
+.scriptoon button.round:hover { background: rgba(255,255,255,.17); }
 .scriptoon .thumb { border-radius: 10px; }
 .scriptoon .tick { background: #FFD166; color: #14171C; border-radius: 99px; padding: 3px; margin: 7px; opacity: 0; }
 .scriptoon button.opt:checked .tick { opacity: 1; }
@@ -68,6 +71,7 @@ window.scriptoon { color: #F3F5EF; font-size: 15px; background-color: #12211C; b
 .scriptoon .code { font-family: "DejaVu Sans Mono"; font-size: 13px; background: rgba(255,255,255,.08); border-radius: 10px; padding: 8px 12px; }
 .scriptoon dialog sheet { background-color: #1B2E27; background-image: radial-gradient(ellipse 80% 70% at 0% 0%, rgba(84,140,114,.36), rgba(84,140,114,0)); border: 1px solid rgba(255,255,255,.18); border-radius: 24px; color: #F3F5EF; }
 '''
+NOSLEEP = ['systemd-inhibit', '--what=sleep:idle', '--who=Scriptoon', '--why=Making a video'] if shutil.which('systemd-inhibit') else []
 def fmt(s): s = round(s); return f'{s // 3600}:{s // 60 % 60:02d}:{s % 60:02d}' if s >= 3600 else f'{s // 60}:{s % 60:02d}'
 def lab(t, *cls, x=0, **k): return Gtk.Label(label=t, css_classes=list(cls), xalign=x, **k)
 def box(v=False, gap=8, *kids, **k):
@@ -88,6 +92,28 @@ class Loop(Gtk.Picture):
     def still(s): s.n = 0; s.fr and s.set_paintable(texture(s.fr[int(len(s.fr) * .8)]))
     def step(s):
         if s.fr: s.set_paintable(texture(s.fr[min(s.n, len(s.fr) - 1)])); s.n = (s.n + 1) % (len(s.fr) + 14)
+
+class Player(Gtk.Picture):
+    """plays a sample video again and again (ffmpeg sends the pictures, at the right speed)"""
+    def __init__(s): super().__init__(can_shrink=True, content_fit=Gtk.ContentFit.COVER, overflow=Gtk.Overflow.HIDDEN, css_classes=['screen']); s.p = None; s.wait = False
+    def play(s, f, w, h, still):
+        s.stop(); s.set_paintable(still)
+        if not os.path.exists(f): return
+        try: s.p = subprocess.Popen([paths.ffmpeg(), '-v', 'error', '-re', '-stream_loop', '-1', '-threads', '2', '-i', f, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, bufsize=w * h * 3, **QUIET)
+        except OSError: return
+        threading.Thread(target=s.read, args=(s.p, w, h), daemon=True).start()
+    def read(s, p, w, h):
+        n = w * h * 3
+        while len(b := p.stdout.read(n)) == n:
+            if p is not s.p: break
+            if not s.wait: s.wait = True; GLib.idle_add(s.show_frame, p, b, w, h)       # when the window is busy, skip a picture
+        p.stdout.close(); p.wait()
+    def show_frame(s, p, b, w, h):
+        s.wait = False
+        if p is s.p: s.set_paintable(Gdk.MemoryTexture.new(w, h, Gdk.MemoryFormat.R8G8B8, GLib.Bytes.new(b), w * 3))
+    def stop(s):
+        p, s.p = s.p, None
+        if p: p.kill()
 
 class Win(Adw.ApplicationWindow):
     def __init__(s, app):
@@ -145,9 +171,19 @@ class Win(Adw.ApplicationWindow):
     def pick(s, b, key, v):
         s.v[key] = v; s.save()
         if key == 'size': s.shapes()
-        if key == 'style': s.loops[v].n = 0
+        if key == 'style': s.loops[v].n = 0; s.look()
         if key in ('voice', 'speed'): s.listen()
         s.count()
+    def look(s):
+        """a small window that shows the chosen style from the inside"""
+        tall = s.v['size'] == 'tall'; W, H = (270, 480) if tall else (640, 360); pl = Player(); pl.set_size_request(W, H); pl.set_halign(Gtk.Align.CENTER); nm = lab('', 'big', x=.5); nm.set_hexpand(True)
+        def show(k=0):
+            v = s.v['style'] = STYLES[(STYLES.index(s.v['style']) + k) % len(STYLES)]; s.sb[v].set_active(True); s.save(); nm.set_label(s.t(v)); fr = s.loops[v].fr
+            pl.play(f"{HERE}/assets/samples/{v}-{'tall' if tall else 'wide'}.mp4", *((406, 720) if tall else (960, 540)), texture(fr[-1]) if fr else None)
+        def arrow(ic, k, t): b = Gtk.Button(icon_name=ic, css_classes=['round'], tooltip_text=s.t(t), valign=Gtk.Align.CENTER); b.update_property([Gtk.AccessibleProperty.LABEL], [s.t(t)]); b.connect('clicked', lambda *_: show(k)); return b
+        use = button(s.t('use'), lambda: d.close(), 'main'); use.set_halign(Gtk.Align.CENTER)
+        d = s.dialog(s.t('look'), box(True, 14, pl, box(False, 10, arrow('go-previous-symbolic', -1, 'prev'), nm, arrow('go-next-symbolic', 1, 'next')), use, margin_start=24, margin_end=24, margin_bottom=22, margin_top=4), W + 48 if not tall else 380, -1)
+        d.connect('closed', lambda *_: pl.stop()); s.connect('close-request', lambda *_: pl.stop()); d.set_focus(use); show()
     def listen(s):
         s.hush(); f = f"{HERE}/assets/voices/{s.v['voice']}-{s.v['speed']:g}.wav"; c = next(filter(None, map(shutil.which, ('pw-play', 'paplay', 'aplay'))), None)
         if not os.path.exists(f): return
@@ -208,7 +244,7 @@ class Win(Adw.ApplicationWindow):
         if s.p: return
         if not s.text().strip(): return s.err(s.t('empty'))
         s.hush(); tmp = tempfile.mkdtemp(prefix='scriptoon-'); a = s.args(tmp) + (['--preview', tmp + '/preview.png'] if preview else []); s.busy(True); s.msg.set_label(s.t(m)); s.eta.set_label(''); s.pct.set_label(''); s.bar.set_fraction(0); s.t0 = time.time(); s.p0 = s.result = None
-        if shutil.which('systemd-inhibit'): a = ['systemd-inhibit', '--what=sleep:idle', '--who=Scriptoon', '--why=Making a video'] + a
+        if NOSLEEP and subprocess.run([*NOSLEEP, 'true'], capture_output=True).returncode == 0: a = NOSLEEP + a         # not every system allows it
         s.p = subprocess.Popen(a, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, encoding='utf-8', errors='replace', start_new_session=not WIN, **QUIET); threading.Thread(target=s.read, args=(s.p, tmp), daemon=True).start()
     def busy(s, on): s.main.set_sensitive(not on); s.lg.set_sensitive(not on); s.st.set_visible_child_name('busy' if on else 'idle')
     def start(s): s.run('prep')
@@ -253,7 +289,7 @@ class App(Adw.Application):
             Adw.StyleManager.get_default().set_color_scheme(Adw.ColorScheme.FORCE_DARK); c = Gtk.CssProvider(); c.load_from_string(CSS); Gtk.StyleContext.add_provider_for_display(Gdk.Display.get_default(), c, 900); w = Win(s)
         w.present()
 def screenshot(a, f, make=''):
-    """scriptoon --screenshot out.png [gallery|video]: used to test the installed program"""
+    """scriptoon --screenshot out.png [gallery|style|video]: used to test the installed program"""
     P = []
     def shot():
         w = a.get_active_window() or a.get_windows()[0]; P or P.append(Gtk.WidgetPaintable.new(w)); n = Gtk.Snapshot(); P[0].snapshot(n, w.get_width(), w.get_height()); t = n.to_node()
@@ -262,6 +298,7 @@ def screenshot(a, f, make=''):
     def go():
         w = a.get_active_window(); w.example()
         if make == 'gallery': w.gallery()
+        if make == 'style': w.look()
         if make == 'video':
             w.buf.set_text('How it works\n\nThe server sends the page.'); w.nm.set_text('selftest'); w.start(); GLib.timeout_add(500, lambda: not (w.p is None and (shot() or True))); return
         GLib.timeout_add(2500, shot)

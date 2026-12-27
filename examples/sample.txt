@@ -1,0 +1,17 @@
+# How a website opens
+
+A server is a computer that sends you the page. It answers in 200 milliseconds.
+
+```flow From you to the server
+Browser -> DNS -> Server
+> The browser finds the address, then asks the server.
+```
+
+# The page arrives
+
+The page has three parts:
+- HTML: the words
+- CSS: the colours
+- JavaScript: the actions
+
+Good design makes learning easy.

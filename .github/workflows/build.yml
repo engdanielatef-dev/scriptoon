@@ -44,14 +44,14 @@ jobs:
           $d = "$env:LOCALAPPDATA\Programs\Scriptoon"
           $env:GSK_RENDERER = 'cairo'
           & "$d\vm-tool.exe" make examples\example.txt --style glass --preview shots\preview.png 2>&1 | Select-Object -Last 15
-          foreach ($m in 'main', 'gallery', 'video') {
+          foreach ($m in 'main', 'gallery', 'style', 'video') {
             $p = Start-Process "$d\Scriptoon.exe" -ArgumentList '--screenshot', "$pwd\shots\$m.png", $m -PassThru
             if (!$p.WaitForExit($(if ($m -eq "video") { 300000 } else { 90000 }))) { $p.Kill(); Write-Host "$m timed out" } else { Write-Host "$m done $(Get-Date -Format T)" }
           }
           $v = "$env:USERPROFILE\Videos\Scriptoon\selftest - dark.mp4"
           Get-ChildItem "$env:LOCALAPPDATA\Scriptoon\jobs" -Recurse -Filter log.txt | ForEach-Object { Get-Content $_.FullName | Select-Object -Last 20 }
           if (Test-Path $v) { Copy-Item $v shots\selftest.mp4 }
-          foreach ($f in 'preview.png', 'main.png', 'gallery.png', 'video.png', 'selftest.mp4') { if (!(Test-Path "shots\$f")) { Write-Host "MISSING $f"; $bad = 1 } }
+          foreach ($f in 'preview.png', 'main.png', 'gallery.png', 'style.png', 'video.png', 'selftest.mp4') { if (!(Test-Path "shots\$f")) { Write-Host "MISSING $f"; $bad = 1 } }
           if ($bad) { exit 1 }
       - uses: actions/upload-artifact@v7
         if: always()
@@ -74,10 +74,10 @@ jobs:
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q ./dist/Scriptoon-Linux.deb xvfb dbus-x11 > /dev/null
           mkdir shots; export GSK_RENDERER=cairo
-          for m in main gallery video; do date +%T; timeout $([ $m = video ] && echo 300 || echo 90) dbus-run-session xvfb-run -a scriptoon --screenshot $PWD/shots/$m.png $m || true; done
+          for m in main gallery style video; do date +%T; timeout $([ $m = video ] && echo 300 || echo 90) dbus-run-session xvfb-run -a scriptoon --screenshot $PWD/shots/$m.png $m || true; done
           cp ~/Videos/Scriptoon/selftest*.mp4 shots/selftest.mp4 || true
           tail -n 20 ~/.local/share/scriptoon/jobs/*/log.txt || true
-          for f in main.png gallery.png video.png selftest.mp4; do test -s shots/$f || { echo "MISSING $f"; exit 1; }; done
+          for f in main.png gallery.png style.png video.png selftest.mp4; do test -s shots/$f || { echo "MISSING $f"; exit 1; }; done
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: linux-test, path: shots, retention-days: 5 }

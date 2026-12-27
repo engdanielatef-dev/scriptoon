@@ -7,7 +7,7 @@ HOME = os.path.expanduser('~')
 DATA = os.path.join(os.environ.get('LOCALAPPDATA') or HOME, 'Scriptoon') if WIN else os.path.join(os.environ.get('XDG_DATA_HOME') or HOME + '/.local/share', 'scriptoon')
 JOBS = DATA + '/jobs'; CONF = DATA + '/settings.json' if WIN else os.path.join(os.environ.get('XDG_CONFIG_HOME') or HOME + '/.config', 'scriptoon.json')
 OUT = os.path.join(HOME, 'Videos', 'Scriptoon')
-MODELS = HERE + '/models'
+MODELS = os.environ.setdefault('SCRIPTOON_MODELS', HERE + '/models')      # the voice program is in its own folder: it gets the place from here
 
 def fonts():
     """use the fonts that come with the program (before anything draws text)"""
