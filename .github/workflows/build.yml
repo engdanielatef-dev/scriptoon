@@ -1,0 +1,85 @@
+name: Build
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+env:
+  TAG: v0.1
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: '3.12' }
+      - name: Voice engine, model and ffmpeg
+        shell: bash
+        run: python packaging/fetch.py --ffmpeg && sh packaging/voice.sh
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: UCRT64
+          update: true
+          install: >-
+            mingw-w64-ucrt-x86_64-gtk4 mingw-w64-ucrt-x86_64-libadwaita mingw-w64-ucrt-x86_64-python-gobject
+            mingw-w64-ucrt-x86_64-python-cairo mingw-w64-ucrt-x86_64-pyinstaller mingw-w64-ucrt-x86_64-librsvg
+      - name: Program
+        shell: msys2 {0}
+        run: pyinstaller --noconfirm --distpath dist --workpath build/app packaging/app.spec && mv dist/voice dist/Scriptoon/voice
+      - name: Installer
+        shell: pwsh
+        run: |
+          $i = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (!(Test-Path $i)) { choco install innosetup -y --no-progress | Out-Null }
+          & $i /Q packaging\windows.iss; if ($LASTEXITCODE) { exit 1 }
+          Get-Item dist\*.exe | Select-Object Name, Length
+      - name: Install it and make a real video
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory shots | Out-Null
+          Start-Process dist\Scriptoon-Windows-Setup.exe -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -Wait
+          $d = "$env:LOCALAPPDATA\Programs\Scriptoon"
+          $env:GSK_RENDERER = 'cairo'
+          & "$d\vm-tool.exe" make examples\example.txt --style glass --preview shots\preview.png 2>&1 | Select-Object -Last 15
+          foreach ($m in 'main', 'gallery', 'video') {
+            $p = Start-Process "$d\Scriptoon.exe" -ArgumentList '--screenshot', "$pwd\shots\$m.png", $m -PassThru
+            if (!$p.WaitForExit(420000)) { $p.Kill(); Write-Host "$m timed out" }
+          }
+          $v = "$env:USERPROFILE\Videos\Scriptoon\selftest.mp4"
+          Get-ChildItem "$env:LOCALAPPDATA\Scriptoon\jobs" -Recurse -Filter log.txt | ForEach-Object { Get-Content $_.FullName | Select-Object -Last 20 }
+          if (Test-Path $v) { Copy-Item $v shots\ }
+          foreach ($f in 'preview.png', 'main.png', 'gallery.png', 'video.png', 'selftest.mp4') { if (!(Test-Path "shots\$f")) { Write-Host "MISSING $f"; $bad = 1 } }
+          if ($bad) { exit 1 }
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: windows-test, path: shots, retention-days: 5 }
+      - name: Upload
+        shell: bash
+        run: gh release upload $TAG dist/Scriptoon-Windows-Setup.exe --clobber
+  linux:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: '3.12' }
+      - name: Voice engine and model
+        run: python packaging/fetch.py && sh packaging/voice.sh
+      - name: Package
+        run: sh packaging/deb.sh && ls -la dist
+      - name: Install it and make a real video
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ./dist/Scriptoon-Linux.deb xvfb dbus-x11 > /dev/null
+          mkdir shots; export GSK_RENDERER=cairo
+          for m in main gallery video; do timeout 420 dbus-run-session xvfb-run -a scriptoon --screenshot $PWD/shots/$m.png $m || true; done
+          cp ~/Videos/Scriptoon/selftest.mp4 shots/ || true
+          tail -n 20 ~/.local/share/scriptoon/jobs/*/log.txt || true
+          for f in main.png gallery.png video.png selftest.mp4; do test -s shots/$f || { echo "MISSING $f"; exit 1; }; done
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: linux-test, path: shots, retention-days: 5 }
+      - name: Upload
+        run: gh release upload $TAG dist/Scriptoon-Linux.deb --clobber

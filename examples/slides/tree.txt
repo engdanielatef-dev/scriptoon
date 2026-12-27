@@ -1,0 +1,9 @@
+```tree The page as a tree
+html
+  head
+    title
+  body
+    h1
+    p
+> Every page is a tree. The html element holds the head and the body, and each one holds its own children.
+```

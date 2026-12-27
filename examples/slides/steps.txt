@@ -1,0 +1,8 @@
+```steps Solve the equation
+2x + 3 = 11
+> Start with the equation.
+2x = 8 # subtract 3 from both sides
+> Take 3 away from both sides, so 2x = 8.
+x = 4 # divide both sides by 2
+> Divide by 2, and x = 4.
+```

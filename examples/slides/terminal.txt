@@ -1,0 +1,7 @@
+```terminal
+$ ls -l notes.txt
+-rw-r--r-- 1 user user 120 notes.txt
+> The first command shows the permissions of the file.
+$ chmod 755 notes.txt
+> Then chmod changes them.
+```

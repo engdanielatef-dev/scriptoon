@@ -1,0 +1,9 @@
+__pycache__/
+env
+models
+build/
+dist/
+bin/
+voice/
+*.exe
+*.deb

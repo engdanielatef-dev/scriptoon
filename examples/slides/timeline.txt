@@ -1,0 +1,6 @@
+```timeline
+1989: The web is proposed
+1991: First website goes online
+1995: JavaScript appears
+2014: HTML5 becomes a standard
+```

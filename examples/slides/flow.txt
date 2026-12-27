@@ -1,0 +1,4 @@
+```flow
+Browser -> DNS server -> Web server -> Database
+> The request passes through these machines, one after the other.
+```

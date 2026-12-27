@@ -1,0 +1,117 @@
+# Teaching slides
+
+When you open a page, the request passes through four machines, one after the other, before the page comes back to you.
+
+Browser -> DNS server -> Web server -> Database
+
+```cycle The CPU cycle
+Fetch -> Decode -> Execute -> Store
+> The processor fetches an instruction, decodes it, executes it, and stores the result. Then it starts again.
+```
+
+```sequence TCP handshake
+Client -> Server: SYN
+> The client asks to open a connection.
+Server -> Client: SYN + ACK
+> The server agrees, and asks the same question back.
+Client -> Server: ACK
+> The client confirms, and now both sides are ready.
+== Connection open
+Client -> Server: GET /index.html
+> Only now can the browser ask for the page.
+```
+
+```compare
+TCP vs UDP
+Connection: opened first | not needed
+> TCP opens a connection first. UDP just sends.
+Lost data: sent again | ignored
+> When something is lost, TCP sends it again and UDP ignores it.
+Used for: web pages, email | live video, games
+> So TCP suits web pages, and UDP suits live video.
+```
+
+```steps Solve the equation
+2x + 3 = 11
+> Start with the equation.
+2x = 8 # subtract 3 from both sides
+> Take 3 away from both sides, so 2x = 8.
+x = 4 # divide both sides by 2
+> Divide by 2, and x = 4.
+```
+
+```graph A quadratic function
+y = x^2 - 4
+> This curve is y = x^2 - 4.
+(-2, 0) Root
+(2, 0) Root
+> It crosses the x axis at minus 2 and at 2. These are the roots.
+(0, -4) Vertex
+> Its lowest point is the vertex.
+```
+
+```gantt First come, first served
+P1 0-5
+> P1 arrives first, so it runs from 0 to 5.
+P2 5-8
+> P2 waits, then runs from 5 to 8.
+P3 8-16
+> P3 is last.
+Average waiting time = (0 + 5 + 8) / 3 = 4.33
+> Add the waiting times and divide by 3.
+```
+
+```tree The page as a tree
+html
+  head
+    title
+  body
+    h1
+    p
+> Every page is a tree. The html element holds the head and the body, and each one holds its own children.
+```
+
+```timeline
+1989: The web is proposed
+1991: First website goes online
+1995: JavaScript appears
+2014: HTML5 becomes a standard
+```
+
+```mistake
+Wrong: HTTP encrypts your password
+> Many students write that HTTP encrypts the password.
+Right: HTTPS encrypts it, HTTP sends plain text
+> It is HTTPS that encrypts. HTTP sends plain text.
+```
+
+```venn
+A: Football
+B: Tennis
+A only: 12
+> 12 students play only football.
+both: 5
+> 5 students play both.
+B only: 8
+> 8 play only tennis.
+A or B: 
+> The union is everyone inside the two circles, 25 students.
+```
+
+```terminal
+$ ls -l notes.txt
+-rw-r--r-- 1 user user 120 notes.txt
+> The first command shows the permissions of the file.
+$ chmod 755 notes.txt
+> Then chmod changes them.
+```
+
+```js
+function add(a, b) {
+> First we give the function a name and two inputs.
+  let sum = a + b;
+> This line adds them.
+  return sum;
+}
+> And here the result goes back to the caller.
+```

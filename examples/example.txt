@@ -1,0 +1,34 @@
+How the web really works
+
+Every day you open a website in less than one second. But what happens in that second? Four machines talk to each other before you see anything.
+
+First, your browser asks for the address. A domain name is a name that people can remember, like example.com. The network does not understand names, it only understands numbers.
+
+So the browser asks a DNS server. DNS is the phone book of the internet. You give it a name, and it gives you a number.
+الـ DNS زي دليل التليفونات
+
+Second, the browser sends a request to the server. The request travels through cables, routers, and satellites. It can cross 5,000 kilometres in the time of one blink.
+
+## Inside the server
+
+The server has three jobs:
+- Security: check who is asking
+- Logic: decide what to send
+- Storage: read the data from the database
+
+When the answer is ready, the server sends back HTML, CSS, and JavaScript.
+
+```
+<h1>Hello</h1>
+<p>This is a page.</p>
+```
+
+The browser reads this code and draws the page. If the page needs more than 3 seconds, 53% of mobile users leave.
+
+Q (Own question): What does a DNS server do?
+A) Stores the pages of the website
+B) Turns a name into a number
+C) Draws the page
+Answer: B. It is a phone book, and nothing more.
+
+Speed is not a luxury. It is part of the design.

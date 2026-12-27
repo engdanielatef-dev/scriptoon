@@ -1,0 +1,4 @@
+```cycle The CPU cycle
+Fetch -> Decode -> Execute -> Store
+> The processor fetches an instruction, decodes it, executes it, and stores the result. Then it starts again.
+```

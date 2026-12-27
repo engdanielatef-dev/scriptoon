@@ -1,0 +1,6 @@
+```mistake
+Wrong: HTTP encrypts your password
+> Many students write that HTTP encrypts the password.
+Right: HTTPS encrypts it, HTTP sends plain text
+> It is HTTPS that encrypts. HTTP sends plain text.
+```

@@ -1,0 +1,9 @@
+```js
+function add(a, b) {
+> First we give the function a name and two inputs.
+  let sum = a + b;
+> This line adds them.
+  return sum;
+}
+> And here the result goes back to the caller.
+```

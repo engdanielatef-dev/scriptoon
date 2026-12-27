@@ -1,0 +1,9 @@
+```compare
+TCP vs UDP
+Connection: opened first | not needed
+> TCP opens a connection first. UDP just sends.
+Lost data: sent again | ignored
+> When something is lost, TCP sends it again and UDP ignores it.
+Used for: web pages, email | live video, games
+> So TCP suits web pages, and UDP suits live video.
+```

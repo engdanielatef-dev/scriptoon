@@ -1,0 +1,12 @@
+```venn
+A: Football
+B: Tennis
+A only: 12
+> 12 students play only football.
+both: 5
+> 5 students play both.
+B only: 8
+> 8 play only tennis.
+A or B: 
+> The union is everyone inside the two circles, 25 students.
+```

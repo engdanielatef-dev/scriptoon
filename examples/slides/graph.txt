@@ -1,0 +1,9 @@
+```graph A quadratic function
+y = x^2 - 4
+> This curve is y = x^2 - 4.
+(-2, 0) Root
+(2, 0) Root
+> It crosses the x axis at minus 2 and at 2. These are the roots.
+(0, -4) Vertex
+> Its lowest point is the vertex.
+```

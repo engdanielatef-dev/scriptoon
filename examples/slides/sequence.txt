@@ -1,0 +1,11 @@
+```sequence TCP handshake
+Client -> Server: SYN
+> The client asks to open a connection.
+Server -> Client: SYN + ACK
+> The server agrees, and asks the same question back.
+Client -> Server: ACK
+> The client confirms, and now both sides are ready.
+== Connection open
+Client -> Server: GET /index.html
+> Only now can the browser ask for the page.
+```
